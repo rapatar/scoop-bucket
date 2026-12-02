@@ -1,0 +1,25 @@
+{
+    "version": "0.1.0-alpha.7",
+    "description": "Lightweight native email, calendar and contacts client (preview).",
+    "homepage": "https://flectar.com/mail/",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/flectar/mail/releases/download/v0.1.0-alpha.7/flectar-mail-0.1.0-alpha.7-windows-x64.zip",
+    "hash": "37d0366f3c20235097c7b59b733c347002e092b78c8b499b90e018c67282cc1a",
+    "shortcuts": [
+        [
+            "flectar-mail.exe",
+            "Flectar Mail"
+        ]
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/flectar/mail/releases/latest",
+        "regex": "(?:v|V)?([\\w.-]+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-x64.zip",
+        "hash": {
+            "url": "https://github.com/flectar/mail/releases/download/v$version/SHA256SUMS",
+            "find": "([a-fA-F0-9]{64})\\s+flectar-mail-$version-windows-x64\\.zip"
+        }
+    }
+}
