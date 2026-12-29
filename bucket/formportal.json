@@ -1,0 +1,33 @@
+{
+    "version": "0.89.3",
+    "description": "App management: one place to install, open, update and roll back every FormAI app.",
+    "homepage": "https://formai.tools/formportal/",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/nodemode-dev/formportal/releases/download/v0.89.3/formportal-0.89.3-windows-x86_64-setup.exe#/dl.7z",
+    "hash": "e8d1a99aca6247c866c10f0de5f01129aab5a7c035714cc9d9de8c41461be926",
+    "bin": [
+        [
+            "formportal.exe",
+            "formportal"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "formportal.exe",
+            "FormPortal"
+        ]
+    ],
+    "env_set": {
+        "FORMPORTAL_ROOT": "$persist_dir"
+    },
+    "checkver": {
+        "github": "https://github.com/nodemode-dev/formportal"
+    },
+    "autoupdate": {
+        "url": "https://github.com/nodemode-dev/formportal/releases/download/v$version/formportal-$version-windows-x86_64-setup.exe#/dl.7z",
+        "hash": {
+            "url": "https://github.com/nodemode-dev/formportal/releases/download/v$version/SHA256SUMS.txt",
+            "regex": "$sha256\\s+formportal-$version-windows-x86_64-setup\\.exe"
+        }
+    }
+}
